@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:2abe18e49be886338189dc9459da5d679558ba1cc03a77fb3af594753e559f9e",
+  "pageVersion": "sha256:ba38ceff9f4260635b4518b44bd9da15478770c177e3c872898c299c5f62d911",
   "claims": [
     {
       "id": "claim_b8f9a6a36966420aa546920ebbdbe472",
       "statement": "The project recreates reference/altec-noc-original.html as a Svelte 5 + shadcn app targeting a Windows-installable Tauri 2 desktop app and a web app served from Docker/Portainer, with a Tauri window titled Altec Network Operations Center.",
       "evidence": [
         {
-          "resource": "repo://README.md#L1-L24",
-          "version": "repo-lines-v1:sha256:44a43555c923cc9ccfd03179b5ed5f637264901ce0207032bb8f84a7a443e4e9:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFkMTU5MjUzYTgyODJkZmFmMmIwMmU5NTJmNzkwNmQ2OTZlYzY5NTRlZDI4ZWI4NGRhNDgzNzQwMWEwNzNkMGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5YjEyNGMxOThmZWVmNzUxZjNmOTcwNGU1NThhOWI0MDMyOGU2MmU0ODllZWM0NWFmM2IzNjQ0OWRkNTdjNTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgxZTI0N2U1NmUwMjYzYTMyMzg3NzE4MGEwMDdmYWYzMjFjY2Q4OWJmOGM5ZmJlYTM4Yjg3YmFlNDJlMWViZTAifQ"
+          "resource": "repo://README.md#L1-L33",
+          "version": "repo-lines-v1:sha256:794d39820fbbaf00da137714e8bb89ea7f74eff716bc8d59397e33dde21e7af7:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFkMTU5MjUzYTgyODJkZmFmMmIwMmU5NTJmNzkwNmQ2OTZlYzY5NTRlZDI4ZWI4NGRhNDgzNzQwMWEwNzNkMGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk5YjEyNGMxOThmZWVmNzUxZjNmOTcwNGU1NThhOWI0MDMyOGU2MmU0ODllZWM0NWFmM2IzNjQ0OWRkNTdjNTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgxZTI0N2U1NmUwMjYzYTMyMzg3NzE4MGEwMDdmYWYzMjFjY2Q4OWJmOGM5ZmJlYTM4Yjg3YmFlNDJlMWViZTAifQ"
         },
         {
           "resource": "repo://openspec/config.yaml#L1-L36",
@@ -22,19 +22,23 @@
     },
     {
       "id": "claim_cf76f288860b4c2b84eef9ef4d27fbba",
-      "statement": "Browser development uses npm i and npm run dev on strict port 1420; desktop development uses npm run tauri dev; Windows setup runs scripts/setup-windows.ps1 to check/install Node, Rust, MSVC build tools, and WebView2.",
+      "statement": "Browser development uses npm install/ci and npm run dev on strict port 1420; desktop development uses npm run tauri dev; on Windows, scripts/setup-windows.ps1 requires winget and installs missing Node LTS, the rustup MSVC toolchain, and Visual Studio 2022 Build Tools (Visual C++ workload), then runs npm install and optionally tauri dev/build.",
       "evidence": [
         {
-          "resource": "repo://README.md#L26-L56",
-          "version": "repo-lines-v1:sha256:86cea4919682bc5be4c834d87158112c27be2f3a3be7c41bebdc0c55b34207d0:eyJzZWxlY3RlZExpbmVDb3VudCI6MzEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3YzA2YzU2MWQ1YzMyNzM0MzY4NTI2OGE0NmIzMzkxZjM5OThlZWU4OTBkMmJlNTFmMGQyMWNjNGE1M2FlNmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjdmNzlhNWNkYWJkNjE0NGVjMzBjODI0ZmNlNTRjODAxNDQyMDc2ODM1YTI0MDk1MGE4ZDIyYjgyOWM1Mjg1NzMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIzYmJiMGQ4YzAwNzQ1ODllOGFhOWM5NTFlNDBiZjYwYTQzNzU2MjIyZjA0MzYwMDg0MzkxM2VhMzE1YTViZmMifQ"
+          "resource": "repo://README.md#L18-L46",
+          "version": "repo-lines-v1:sha256:8bcf30466443582f613e09c5e5ab1e1836df1792fe49b0e51065133761b7078e:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkNzJlN2VjMmY3MTRjMTQyN2ZiYWIxNDc4N2E1NjA0YWQ0MjNlMDNlZTYwYmNhZTc1Y2I3MWVmYzA3N2NjZTciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2M2U5YWRjY2NjYThiOWQ2NWMwODVlOWQ4ZDJhYWM1MjU5MzNmMmQxZGRmOWNkMzgxM2VkYmEzNTcyNzQyMmUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjE5YjU3Mjk3MjYxN2E0ZmMwNmVlMzhjMjdhMDg0YmNmYzZiZWUxYjQ2NzZlMDY0OGQ0M2U4NzUzOTkxMjk4MmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM5MzI4NzFjMTYwYjA2MmFjOWE1NjVlZDQzZDNmMDYyZWYxNWIzNDZjNDBhZDEzNGZmMmE3ZWUzZDQ0ZDU1NzMifQ"
         },
         {
           "resource": "repo://package.json#L12-L28",
           "version": "repo-lines-v1:sha256:b1e42e36e20051a286d796801c97682a40ded68cf5a8240bfc347f6b426ae6bc:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI3M2NhMGRkN2QzYTM4OWJiODNhMzhhMWIzYzQ5MzhlZjA5ZDFmZjhiYTYxYzA3NTM4YTE1NTNkNDkyYmEyZjciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZlNTAzMjQ5NjI1NjU2ODVhNTljMzk3NWUxYTU0MjRhODE3NWJhNDBmN2RmYTNhMDk2NTc5MTliMjFjZDkyNmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVkNWI2NmQ0MDFiNzUwZWI5ZjEzYjBiMjIxN2Q3ODQ3ZjQwMjIwMzNiYzU5MzM2ODdkMmIxNzA1Y2EwMDk3NzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmYTU5ZmMzOGVlOTkyOGZmNGUxZGQyNzY1Y2UyZjAzMTI2ODgwYzM0OTQ1ZjJlZjk2N2RkODc2MzNhMGRhNzUifQ"
         },
         {
-          "resource": "repo://scripts/setup-windows.ps1#L1-L90",
-          "version": "repo-lines-v1:sha256:491844924855c0930716cc0a12b8078da9645fbb579ac0bef3acc2498aab4fdc:eyJzZWxlY3RlZExpbmVDb3VudCI6OTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1MGJlMTgwZGE0ZDU4NTQyMzc0NTNmMzU5YzBkZThjMzhkNzQ3OTFlMjk4YTJlZGI2OTNjNjViMDg5YmIyMGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU2NmFlZmZmOWU3MDNkMDEzZDM5YTgyMjY2MTVkODEwYTgwYTg4MzQ1ZjAzODM4YmZmMDhkZDBmMWUwNzQwMzUifQ"
+          "resource": "repo://scripts/setup-windows.ps1#L100-L180",
+          "version": "repo-lines-v1:sha256:2b6308e6e32edf802a26e3bd6be4abbb1593c153d789c8bee9a5075fec0a845a:eyJzZWxlY3RlZExpbmVDb3VudCI6ODEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk2Y2M0NGNmNTllMjliOTMyYmQ1YTA1ZmIzOGMzZDQ1MWMwMzRjNjEwYzRlMzc5YmIwNTA1ODFkMDFkYWU0ODQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkzNGVjZWQ2MjRmNjhlMDRjZWQyNDVlNmI1MGZhMzViOGE4NGM3NjQzMGM5MGY0MzgxYTRhM2ZjZDQyZjQ1ZTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRjZGJmZWFjNDA0YWJlYzMwOWEyZmMzZTA3NDQ4M2IzYjcwMGQyZDBlZDA2NDVhZmNhNjczMGMwNjlkOWNmM2EifQ"
+        },
+        {
+          "resource": "repo://vite.config.ts#L31-L37",
+          "version": "repo-lines-v1:sha256:7827fc3ecd4bfec6edfd08721e40f8a67bfa97828d122422b112794b3d1b3f4f:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWJhZDdjYzJkZmFmYzIxNzVmYTJkOTcwNGUwMjAyZjk0MDgzYTlkYTY5YTU4NWIwYjE4YzQ4YmVhMjM2Mjc1ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjJkYTQ4ODcyMWM1NTBmMGE5OWMyM2JmMTlhNzRiZTFkYWM3NmRmZGFlZjFjYTM2NTNhZThlNWUzNzdhYzRmMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMThhZjJjOWVhYTgwOTkxYzcwMDk3MzVlMjExNTk5NjU5YjM5OTdhOTI4ODk4ZDBhMTNlMzE4YjQzOWRhYmNjZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTlmODEwYmNiNTlkYjFkZjliNzJhNzFjYzAwNmI4MTg2Mjg3MTk2ZDdhNjBlYTIwN2MzNmYyMzEyNGU0ZTE1ZSJ9"
         }
       ]
     },
@@ -111,10 +115,42 @@
           "version": "repo-lines-v1:sha256:3a6183cfa432fc5b094ad3768853e2aa1e7383ab0404b985371fd63c4da8437f:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhY2IwMzliZWMzYzk4YThmYmVhYTQ1MzllM2FkY2U5MzZlYjQ4YTJiOTVkYjRiNmZmNDdmYTFmNWY2NmNjOWQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjYTE4M2ZlYTIyMjA2YzQxMGMyMzk5ZDRiNzNkZDgxMjA1Y2JiZjZiZjRiZDY5OTc4ZDJhMWE5ZjAwOGE4ZGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         }
       ]
+    },
+    {
+      "id": "claim_24057b742b8541d7be5a68824c7b7d1c",
+      "statement": "A pushed vMAJOR.MINOR.PATCH tag (or workflow dispatch with an existing tag) triggers release.yml, which validates the SemVer tag and version metadata across package.json, package-lock.json, src-tauri/tauri.conf.json, src-tauri/Cargo.toml, and src-tauri/Cargo.lock, builds macOS/Ubuntu/Windows assets, and publishes the draft release with Windows NSIS and MSI installers.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/release.yml#L120-L152",
+          "version": "repo-lines-v1:sha256:330055bd3915e6f0c0300067e7d24c312de6599c43707bcd038633159c12492b:eyJzZWxlY3RlZExpbmVDb3VudCI6MzMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkYzQ0NGRjYmZkYWVmMTIxZGMwNzdlMTcxYzRjYTNjMGVkOGMzYzhhNjJiMWU1YmRmMjJmMTMzMzM5ZTVlYWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJmYTY3ZjRhN2M0OWQxOGJkOWNjMDU5YTlhYzIwNTlhY2JkZTc4ODAwOGEyNzA4NjQ2YjFlNDZlZjRlZTQ3NjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFjOTcyZmNjNDRiMzg5MGI1Yjg3NzExMjEzZGUwNmRlMzZkNjZkMTdhZmIzODNmZDc1NzhiM2ZmZWZkMjQ3MTYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU4MDM1YjEwNzkxZDc2NjZhYzViOTliMmI0YWExZmQwODE0NDJjZmVmOTBlOTRiMjAwODc1ZjMyNGNhZTAxMWIifQ"
+        },
+        {
+          "resource": "repo://.github/workflows/release.yml#L26-L95",
+          "version": "repo-lines-v1:sha256:d0c539592f34a8894817bc8c101394ac52182995a861f4ca418a2ac224312a3f:eyJzZWxlY3RlZExpbmVDb3VudCI6NzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM4OTk5MTEwM2Y2YmE4ODhlM2RlNzY1MWM1YTMwNWM3N2U1NTQ3Njc3M2FiYTgzOTU5MWVjYzViZDBmMmFiMWUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZjNWQxMjM4Zjg3OTlmYzBmMjgyMjQxYTc0NmZiNTA2YWVjODkxNmI4M2FmMmJmMGYzOTE3MjU2MDliYjAyMjIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjhiN2IxZTZjYzc1MTdhMmVkNDY4MzRiZGQ3MmM5ZDI1ZWQ0OWNiZDk4MTViMTdhNzEzZDdlNWVkZGM1N2Y5YjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM5YWIzNjcwNzU0N2Q1OWJlZWI4ZWUxZTc5MzJhMDk3Yzc2MWU0YjFmZDMyZjFkY2RlM2FlYWQxMmI2MDk4MzkifQ"
+        },
+        {
+          "resource": "repo://README.md#L64-L67",
+          "version": "repo-lines-v1:sha256:3e107769b3de591f75a8496084efda0a69bf92038e7a8938e3049ffa09c00ae0:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDYyYWEzMjQ0NzE5YTcxMTZkMjAwMTdlZGI1Yjk5YzhiY2QxMzM5N2EzZjkxYWIwOWNjNWExZDIyYjU1MzdkMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjRjMDQ0NDIzYTYwZTM2YzczMjliNjkwZDEzMzM4NWU4MjVlYmQ5ZTM2NDI3NDBjMWNiNWVkMzFlYzM0MzcxNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2RjYjRhZTE4ZjFmYzAyOGMzYWI3Y2NkNTA3YjA0ODY4MzFiM2FjYWYxODNjNDYyYWM2ODc4NDAwMmQ1OTZjYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6b0c2504e6524940863de2ab531fbd1e",
+      "statement": "OpenWiki pages are generated documentation from repository evidence, AGENTS.md holds just-in-time wiki retrieval guidance, and README.md is synchronized by .github/scripts/update-readme.mjs.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L1-L16",
+          "version": "repo-lines-v1:sha256:3f65427f27766385406120665601b3866f854937467101977cfcd5ab695bd575:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmMTgwZjljMTI2OTAzYmNjMzMxYWE5NTQ1NmU0OTQ0NGE3ZDRkMDExZThhMmE4M2Y1ZGM4NzAyMzkxODEyZDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5Zjc4NzE0ODkzYWE3Nzk0MmNlYTFjNGEyZTAyMzFkYmI3ZmEyYTQxYTcwYzgxNDYwYTNjNjc1NjJkYTNhYWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://README.md#L81-L81",
+          "version": "repo-lines-v1:sha256:13356597520346a46dc418d63941545675131562ad16da8cff3bb8424de35785:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTMzNTY1OTc1MjAzNDZhNDZkYzQxOGQ2Mzk0MTU0NTY3NTEzMTU2MmFkMTZkYThjZmYzYmI4NDI0ZGUzNTc4NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTMzNTY1OTc1MjAzNDZhNDZkYzQxOGQ2Mzk0MTU0NTY3NTEzMTU2MmFkMTZkYThjZmYzYmI4NDI0ZGUzNTc4NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWYyYjFmNmMxYjIwZDEwMDlmYzk1N2YxY2FhNTczMTlhYzBhNWViMjIxNTgzNzBhZTVlZWM4MTIxYjVhNzA1OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjViZWY0ZWFiNzdjMzFmZDk5Y2FlMTExYmM0MDhlMmNlZTNhOGY2ZGM5YWNmODg5NjU2YjA3ZjQwYThkMzNmNiJ9"
+        }
+      ]
     }
   ],
   "verification": {
     "by": "openwiki/0.11.0",
-    "at": "2026-12-25T18:24:18.176Z"
+    "at": "2026-12-26T14:50:15.386Z"
   }
 }

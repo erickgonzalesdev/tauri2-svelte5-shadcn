@@ -23,11 +23,11 @@
       "completedRunId": "265e3270-85e2-4582-a2fc-2c040b120da0"
     },
     "/openwiki/quickstart.md": {
-      "gitHead": "ccb5653452190d15e264fdc30a53e90180659fd9",
-      "sourceFingerprint": "sha256:3f8953f046b955ef56274034d7d05db9fd08e2c926e3f6119eed5dce5294de4f",
-      "pageVersion": "sha256:2abe18e49be886338189dc9459da5d679558ba1cc03a77fb3af594753e559f9e",
-      "completedBy": "pi",
-      "completedRunId": "265e3270-85e2-4582-a2fc-2c040b120da0"
+      "pageVersion": "sha256:ba38ceff9f4260635b4518b44bd9da15478770c177e3c872898c299c5f62d911",
+      "completedBy": "openwiki/0.11.0",
+      "completedRunId": "fce145c7-01f8-4133-bc60-d7dfd12962bc",
+      "gitHead": "eb4d2851d7fbf7ccd67354ca631c0135e7a07bbf",
+      "sourceFingerprint": "sha256:df138c34785ae70c7825b202d42a482790dc5d46bb66f368d0d3c05e8c1437f9"
     },
     "/openwiki/workflows/build-test-release.md": {
       "gitHead": "ccb5653452190d15e264fdc30a53e90180659fd9",
@@ -37,11 +37,11 @@
       "completedRunId": "265e3270-85e2-4582-a2fc-2c040b120da0"
     },
     "/openwiki/workflows/docs-automation.md": {
-      "pageVersion": "sha256:6199880f1b92136c28c6eba6f681b2d3c4a2bf8382af6c339bc4048c5973013d",
+      "pageVersion": "sha256:d41790f13b9765ba1d5e45da4b9fc4630aaf6f6e29acaacd62b51d34025de707",
       "completedBy": "openwiki/0.11.0",
-      "completedRunId": "7ed84de8-2b85-48f4-9753-03ef780949de",
-      "gitHead": "e070427388fdf376d623500eb62a3c13cf5d08ae",
-      "sourceFingerprint": "sha256:8bf3023f2d7f9629100a0ec20d07cc4e8575bbbe3577efefc9b672d550de616f"
+      "completedRunId": "fce145c7-01f8-4133-bc60-d7dfd12962bc",
+      "gitHead": "eb4d2851d7fbf7ccd67354ca631c0135e7a07bbf",
+      "sourceFingerprint": "sha256:df138c34785ae70c7825b202d42a482790dc5d46bb66f368d0d3c05e8c1437f9"
     }
   }
 }
